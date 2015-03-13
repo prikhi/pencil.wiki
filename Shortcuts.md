@@ -4,6 +4,7 @@
 | newPage                 | => control shift + N           |
 | loadDocument            | => control + O                 |
 | saveDocument            | => control + S                 |
+| quitApplication         | => control + Q                 |
 
 
 # View #
@@ -101,10 +102,9 @@
 
 # Moving shape #
 
-| Moving  1 px            | =>           ↑ ↓ → ←           |
+| Moving  1 px            | =>           ↑ ↓ → ←                   |
 |:------------------------|:---------------------------------------|
-| Moving 20 px            | => Shift   + ↑ ↓ → ←           |
-| Moving  5 px            | => control + ↑ ↓ → ←           |
-=Hide heavy elements
-|hide heavy element| => control al + H                           |
-|Export document| => control al + E                           |
+| Moving 20 px            | => Shift   + ↑ ↓ → ←                   |
+| Moving  5 px            | => control + ↑ ↓ → ←                   |
+|hide heavy element| => control al + H                             |
+|Export document| => control al + E                                |
