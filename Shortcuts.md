@@ -15,7 +15,7 @@
 | zoomOut                 | => control + -                 |
 
 
-# shapes #
+# Shapes #
 
 ## Property ##
 |Display property dialog |=> control + space|
@@ -52,11 +52,11 @@
 
 
 # Tabs #
-|go to next tab          | => CTRL + PageDown                 |
+|go to next tab          | => control + PageDown                 |
 |:-----------------------|:-----------------------------------|
-|go to previous tab      | => CTRL + PageUp                   |
-|move current tab left   | => CTRL + SHIFT + PageDown        |
-|move current tab right  | => CTRL + SHIFT + PageUp          |
+|go to previous tab      | => control + PageUp                   |
+|move current tab left   | => control + shift + PageDown        |
+|move current tab right  | => control + shift + PageUp          |
 
 
 # Editing #
@@ -97,14 +97,14 @@
 |Align Right             | => control + R                     |
 |Align Justify           | => control + J                     |
 |Align InsertLink        | => control + K                     |
-|quit                    | => echap                           |
+|quit                    | => escape                           |
 
 
 # Moving shape #
 
 | Moving  1 px            | =>           ↑ ↓ → ←                   |
 |:------------------------|:---------------------------------------|
-| Moving 20 px            | => Shift   + ↑ ↓ → ←                   |
+| Moving 20 px            | => shift   + ↑ ↓ → ←                   |
 | Moving  5 px            | => control + ↑ ↓ → ←                   |
-|hide heavy element| => control al + H                             |
-|Export document| => control al + E                                |
+|hide heavy element| => control alt + H                             |
+|Export document| => control alt + E                                |
