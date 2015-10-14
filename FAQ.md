@@ -7,16 +7,15 @@ Here is a list of Frequently asked questions related to Pencil.
 ---
 
 
-**Where is the main source of inforamtion about this project?**
+**Where is the main source of information about this project?**
 
-If you want more information about this wonderful wireframing & GUI tool, visit the Product web site http://pencil.evolus.vn
-or the Pencil Project Home at Google Code: http://code.google.com/p/evoluspencil/
+If you want more information about this wonderful wireframing & GUI tool, visit its web site https://github.com/prikhi/pencil
 
 
 ---
 
 
-**How can I zoom the screen in version 1.3?**
+**How can I zoom the screen?**
 
 Use CTRL + mouse scroll wheel
 
@@ -49,11 +48,11 @@ This description will be include in your exported documentation.
 ---
 
 
-**Where download more collection for pencil ?**
+**Where can we download more collections for pencil ?**
 
 The first place is the web site of the Pencil project: http://pencil.evolus.vn/en-US/Downloads/Stencils.aspx
 
-You could find a lot of collections shared by the community, simply dig in the old messages of this group (I find a lot myseflt)
+You could find a lot of collections shared by the community, simply dig in the old messages of this group (I find a lot myself)
 You could also find some of them in the download section of the repository of the Pencil project.: http://code.google.com/p/evoluspencil/downloads/list
 
 
@@ -71,7 +70,7 @@ http://code.google.com/p/evoluspencil/wiki/UsingTemplates
 ---
 
 
-**In the table (Basic Web elements) i cannot add more than 3 lines. Any
+**In the table (Basic Web elements) I cannot add more than 3 lines. Any
 suggestions?**
 
 To add more lines you should use shift+enter and to separate columns, use the | character.
